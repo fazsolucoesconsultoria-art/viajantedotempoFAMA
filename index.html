@@ -259,7 +259,7 @@
     <div class="portal-ring r4"></div>
     <div class="portal-core"></div>
     <div class="portal-silhueta">
-  <svg viewBox="0 0 90 105" width="82" height="95" xmlns="http://www.w3.org/2000/svg" style="overflow:visible">
+  <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg" style="overflow:visible">
     <defs>
       <filter id="eg">
         <feGaussianBlur stdDeviation="2" result="b"/>
@@ -270,30 +270,37 @@
         <stop offset="100%" stop-color="#C84B2A"/>
       </linearGradient>
     </defs>
-    <!-- Envelope body -->
-    <rect x="5" y="4" width="80" height="54" rx="6"
-          fill="rgba(244,121,32,0.10)" stroke="url(#g1)" stroke-width="2.5" filter="url(#eg)"/>
-    <!-- Envelope flap / V -->
-    <path d="M5,4 L45,36 L85,4" fill="none" stroke="url(#g1)" stroke-width="2.5"
-          stroke-linejoin="round" filter="url(#eg)"/>
-    <!-- Wax seal -->
-    <circle cx="45" cy="31" r="5" fill="rgba(244,121,32,0.35)" stroke="#F47920" stroke-width="1.5"/>
-    <!-- Hand fingers -->
-    <rect x="10" y="65" width="9"  height="16" rx="4.5"
-          fill="rgba(244,121,32,0.15)" stroke="#F47920" stroke-width="1.8"/>
-    <rect x="23" y="59" width="9"  height="22" rx="4.5"
-          fill="rgba(244,121,32,0.15)" stroke="#F47920" stroke-width="1.8"/>
-    <rect x="36" y="57" width="9"  height="24" rx="4.5"
-          fill="rgba(244,121,32,0.15)" stroke="#F47920" stroke-width="1.8"/>
-    <rect x="49" y="59" width="9"  height="22" rx="4.5"
-          fill="rgba(244,121,32,0.15)" stroke="#F47920" stroke-width="1.8"/>
-    <rect x="62" y="65" width="9"  height="14" rx="4.5"
-          fill="rgba(244,121,32,0.15)" stroke="#F47920" stroke-width="1.8"/>
-    <!-- Palm base -->
-    <path d="M8,78 Q10,95 45,98 Q80,95 82,78 Q70,83 45,85 Q20,83 8,78Z"
-          fill="rgba(244,121,32,0.12)" stroke="#F47920" stroke-width="1.8"/>
-    <!-- Wrist arc -->
-    <path d="M10,78 Q45,88 80,78" fill="none" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Clock face -->
+    <circle cx="50" cy="50" r="44" fill="rgba(244,121,32,0.08)" stroke="url(#g1)" stroke-width="2.5" filter="url(#eg)"/>
+    <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(244,121,32,0.18)" stroke-width="1"/>
+    <!-- Hour marks (12 positions) -->
+    <line x1="50" y1="8"  x2="50" y2="17" stroke="#F47920" stroke-width="2.5" stroke-linecap="round" transform="rotate(0   50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(30  50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(60  50 50)"/>
+    <line x1="50" y1="8"  x2="50" y2="17" stroke="#F47920" stroke-width="2.5" stroke-linecap="round" transform="rotate(90  50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(120 50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(150 50 50)"/>
+    <line x1="50" y1="8"  x2="50" y2="17" stroke="#F47920" stroke-width="2.5" stroke-linecap="round" transform="rotate(180 50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(210 50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(240 50 50)"/>
+    <line x1="50" y1="8"  x2="50" y2="17" stroke="#F47920" stroke-width="2.5" stroke-linecap="round" transform="rotate(270 50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(300 50 50)"/>
+    <line x1="50" y1="9"  x2="50" y2="15" stroke="rgba(244,121,32,0.6)" stroke-width="1.2" stroke-linecap="round" transform="rotate(330 50 50)"/>
+    <!-- Hour hand -->
+    <line x1="50" y1="50" x2="50" y2="25" stroke="url(#g1)" stroke-width="4" stroke-linecap="round" filter="url(#eg)">
+      <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="720s" repeatCount="indefinite"/>
+    </line>
+    <!-- Minute hand -->
+    <line x1="50" y1="50" x2="50" y2="14" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" filter="url(#eg)">
+      <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="60s" repeatCount="indefinite"/>
+    </line>
+    <!-- Second hand -->
+    <line x1="50" y1="60" x2="50" y2="11" stroke="#F47920" stroke-width="1.2" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <!-- Center cap -->
+    <circle cx="50" cy="50" r="4.5" fill="#F47920" filter="url(#eg)"/>
+    <circle cx="50" cy="50" r="2"   fill="#fff"/>
   </svg>
 </div>
   </div>
